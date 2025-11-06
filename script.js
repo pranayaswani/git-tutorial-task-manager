@@ -1,1 +1,3 @@
-console.log("Task Manager Loaded");
+const handleClick = ()=>{
+    console.log("Task added");
+}
